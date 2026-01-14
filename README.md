@@ -1,16 +1,27 @@
-## Hi there 👋
+Gateway Accounting – Professional Accounting & Bookkeeping Services (UAE)
 
-<!--
-**gatewayae/gatewayae** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Gateway Accounting provides reliable accounting, bookkeeping, and VAT compliance services for startups, SMEs, and growing businesses across the UAE. We help business owners maintain accurate financial records, stay compliant with local regulations, and make confident financial decisions.
 
-Here are some ideas to get you started:
+Services
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Accounting & Financial Reporting
+
+Bookkeeping & Bank Reconciliation
+
+VAT Registration & Compliance
+
+Business Advisory Support
+
+Why Gateway Accounting?
+
+Expertise in UAE accounting and VAT regulations
+
+Accurate, timely, and transparent reporting
+
+Scalable solutions for growing businesses
+
+Client-focused approach
+
+Learn More
+
+🌐 Website: https://gatewayaccounting.ae
